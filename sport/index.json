@@ -1,10 +1,10 @@
 {
  "source": "ESPN (site.api.espn.com + a.espncdn.com)",
- "updated_at": "2026-12-08T20:43:50.127131+00:00",
+ "updated_at": "2026-12-09T05:59:43.790164+00:00",
  "webp": 512,
  "webp_quality": 80,
- "count": 2891,
- "teams": 3674,
+ "count": 2892,
+ "teams": 3675,
  "missing": 783,
  "logos": {
   "mlb/arizona_diamondbacks": {
@@ -7604,6 +7604,22 @@
     "file": "ncaa-base/weber_state_wildcats.webp"
    },
    "fetched_at": "2026-09-20T11:36:27.176861+00:00"
+  },
+  "ncaa-base/west_florida_argonauts": {
+   "name": "West Florida Argonauts",
+   "league": "ncaa-base",
+   "league_name": "NCAA baseball",
+   "slug": "west_florida_argonauts",
+   "team_id": "129816",
+   "logo_url": "https://a.espncdn.com/i/teamlogos/ncaa/500/2697.png",
+   "hash": "https://a.espncdn.com/i/teamlogos/ncaa/500/2697.png",
+   "webp": 512,
+   "webp_quality": 80,
+   "webp_file": {
+    "hash": "https://a.espncdn.com/i/teamlogos/ncaa/500/2697.png",
+    "file": "ncaa-base/west_florida_argonauts.webp"
+   },
+   "fetched_at": "2026-12-09T05:59:43.789563+00:00"
   },
   "ncaa-base/west_georgia_wolves": {
    "name": "West Georgia Wolves",
