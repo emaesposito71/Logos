@@ -1,11 +1,11 @@
 {
  "source": "ESPN (site.api.espn.com + a.espncdn.com)",
- "updated_at": "2026-12-09T21:31:07.590502+00:00",
+ "updated_at": "2026-12-10T10:37:01.526189+00:00",
  "webp": 512,
  "webp_quality": 80,
- "count": 2892,
+ "count": 2893,
  "teams": 3675,
- "missing": 783,
+ "missing": 782,
  "logos": {
   "mlb/arizona_diamondbacks": {
    "name": "Arizona Diamondbacks",
@@ -21343,13 +21343,15 @@
    "league_name": "NCAA hockey maschile",
    "slug": "scranton_falcons",
    "team_id": "2778",
-   "logo_url": "",
-   "logo_missing": true,
-   "hash": "missing",
+   "logo_url": "https://a.espncdn.com/guid/334092ac-28be-3752-a489-ec96b0f5bd37/logos/default.png",
+   "hash": "https://a.espncdn.com/guid/334092ac-28be-3752-a489-ec96b0f5bd37/logos/default.png",
    "webp": 512,
    "webp_quality": 80,
-   "webp_file": null,
-   "fetched_at": "2026-09-20T11:36:37.328982+00:00"
+   "webp_file": {
+    "hash": "https://a.espncdn.com/guid/334092ac-28be-3752-a489-ec96b0f5bd37/logos/default.png",
+    "file": "ncaa-hm/scranton_falcons.webp"
+   },
+   "fetched_at": "2026-12-10T10:37:01.525669+00:00"
   },
   "ncaa-hm/seneca_sting": {
    "name": "Seneca Sting",
