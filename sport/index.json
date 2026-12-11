@@ -1,11 +1,11 @@
 {
  "source": "ESPN (site.api.espn.com + a.espncdn.com)",
- "updated_at": "2026-12-10T10:37:01.526189+00:00",
+ "updated_at": "2026-12-11T04:34:50.255382+00:00",
  "webp": 512,
  "webp_quality": 80,
- "count": 2893,
+ "count": 2894,
  "teams": 3675,
- "missing": 782,
+ "missing": 781,
  "logos": {
   "mlb/arizona_diamondbacks": {
    "name": "Arizona Diamondbacks",
@@ -18687,13 +18687,15 @@
    "league_name": "NCAA football",
    "slug": "virginia_lynchburg_dragons",
    "team_id": "2355",
-   "logo_url": "",
-   "logo_missing": true,
-   "hash": "missing",
+   "logo_url": "https://a.espncdn.com/guid/dc48a172-86b5-806d-0fea-c23cb138123a/logos/default.png",
+   "hash": "https://a.espncdn.com/guid/dc48a172-86b5-806d-0fea-c23cb138123a/logos/default.png",
    "webp": 512,
    "webp_quality": 80,
-   "webp_file": null,
-   "fetched_at": "2026-09-20T11:36:28.778704+00:00"
+   "webp_file": {
+    "hash": "https://a.espncdn.com/guid/dc48a172-86b5-806d-0fea-c23cb138123a/logos/default.png",
+    "file": "ncaa-fb/virginia_lynchburg_dragons.webp"
+   },
+   "fetched_at": "2026-12-11T04:34:50.254842+00:00"
   },
   "ncaa-fb/virginia_state_trojans": {
    "name": "Virginia State Trojans",
