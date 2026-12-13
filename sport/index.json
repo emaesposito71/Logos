@@ -1,11 +1,11 @@
 {
  "source": "ESPN (site.api.espn.com + a.espncdn.com)",
- "updated_at": "2026-12-12T11:55:43.779312+00:00",
+ "updated_at": "2026-12-13T04:47:24.064516+00:00",
  "webp": 512,
  "webp_quality": 80,
- "count": 2894,
+ "count": 2896,
  "teams": 3675,
- "missing": 781,
+ "missing": 779,
  "logos": {
   "mlb/arizona_diamondbacks": {
    "name": "Arizona Diamondbacks",
@@ -12879,13 +12879,15 @@
    "league_name": "NCAA football",
    "slug": "kentucky_christian_knights",
    "team_id": "3077",
-   "logo_url": "",
-   "logo_missing": true,
-   "hash": "missing",
+   "logo_url": "https://a.espncdn.com/guid/5dd8d441-ee03-d21f-09dd-f72518f7e136/logos/default.png",
+   "hash": "https://a.espncdn.com/guid/5dd8d441-ee03-d21f-09dd-f72518f7e136/logos/default.png",
    "webp": 512,
    "webp_quality": 80,
-   "webp_file": null,
-   "fetched_at": "2026-09-20T11:36:28.766564+00:00"
+   "webp_file": {
+    "hash": "https://a.espncdn.com/guid/5dd8d441-ee03-d21f-09dd-f72518f7e136/logos/default.png",
+    "file": "ncaa-fb/kentucky_christian_knights.webp"
+   },
+   "fetched_at": "2026-12-13T04:47:23.659407+00:00"
   },
   "ncaa-fb/kentucky_state_thorobreds": {
    "name": "Kentucky State Thorobreds",
@@ -16139,13 +16141,15 @@
    "league_name": "NCAA football",
    "slug": "reinhardt_eagles",
    "team_id": "2890",
-   "logo_url": "",
-   "logo_missing": true,
-   "hash": "missing",
+   "logo_url": "https://a.espncdn.com/guid/0f713f96-2156-0a66-f7a0-e162e9be8216/logos/primary_logo_on_black_color.png",
+   "hash": "https://a.espncdn.com/guid/0f713f96-2156-0a66-f7a0-e162e9be8216/logos/primary_logo_on_black_color.png",
    "webp": 512,
    "webp_quality": 80,
-   "webp_file": null,
-   "fetched_at": "2026-09-20T11:36:28.776092+00:00"
+   "webp_file": {
+    "hash": "https://a.espncdn.com/guid/0f713f96-2156-0a66-f7a0-e162e9be8216/logos/primary_logo_on_black_color.png",
+    "file": "ncaa-fb/reinhardt_eagles.webp"
+   },
+   "fetched_at": "2026-12-13T04:47:24.062743+00:00"
   },
   "ncaa-fb/rensselaer_engineers": {
    "name": "Rensselaer Engineers",
