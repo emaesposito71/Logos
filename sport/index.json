@@ -1,6 +1,6 @@
 {
  "source": "ESPN (site.api.espn.com + a.espncdn.com)",
- "updated_at": "2026-12-13T20:12:35.094734+00:00",
+ "updated_at": "2026-12-14T09:04:23.791271+00:00",
  "webp": 512,
  "webp_quality": 80,
  "count": 2896,
@@ -16141,15 +16141,15 @@
    "league_name": "NCAA football",
    "slug": "reinhardt_eagles",
    "team_id": "2890",
-   "logo_url": "https://a.espncdn.com/guid/0f713f96-2156-0a66-f7a0-e162e9be8216/logos/default-dark.png",
-   "hash": "https://a.espncdn.com/guid/0f713f96-2156-0a66-f7a0-e162e9be8216/logos/default-dark.png",
+   "logo_url": "https://a.espncdn.com/guid/0f713f96-2156-0a66-f7a0-e162e9be8216/logos/default.png",
+   "hash": "https://a.espncdn.com/guid/0f713f96-2156-0a66-f7a0-e162e9be8216/logos/default.png",
    "webp": 512,
    "webp_quality": 80,
    "webp_file": {
-    "hash": "https://a.espncdn.com/guid/0f713f96-2156-0a66-f7a0-e162e9be8216/logos/default-dark.png",
+    "hash": "https://a.espncdn.com/guid/0f713f96-2156-0a66-f7a0-e162e9be8216/logos/default.png",
     "file": "ncaa-fb/reinhardt_eagles.webp"
    },
-   "fetched_at": "2026-12-13T20:12:35.094036+00:00"
+   "fetched_at": "2026-12-14T09:04:23.790468+00:00"
   },
   "ncaa-fb/rensselaer_engineers": {
    "name": "Rensselaer Engineers",
