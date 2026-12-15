@@ -1,10 +1,10 @@
 {
  "source": "ESPN (site.api.espn.com + a.espncdn.com)",
- "updated_at": "2026-12-14T09:04:23.791271+00:00",
+ "updated_at": "2026-12-15T06:55:29.543100+00:00",
  "webp": 512,
  "webp_quality": 80,
- "count": 2896,
- "teams": 3675,
+ "count": 2897,
+ "teams": 3676,
  "missing": 779,
  "logos": {
   "mlb/arizona_diamondbacks": {
@@ -57088,6 +57088,22 @@
     "file": "wnba/golden_state_valkyries.webp"
    },
    "fetched_at": "2026-09-20T11:00:01.737519+00:00"
+  },
+  "wnba/houston_comets": {
+   "name": "Houston Comets",
+   "league": "wnba",
+   "league_name": "WNBA",
+   "slug": "houston_comets",
+   "team_id": "4",
+   "logo_url": "https://a.espncdn.com/i/teamlogos/wnba/500/hou.png",
+   "hash": "https://a.espncdn.com/i/teamlogos/wnba/500/hou.png",
+   "webp": 512,
+   "webp_quality": 80,
+   "webp_file": {
+    "hash": "https://a.espncdn.com/i/teamlogos/wnba/500/hou.png",
+    "file": "wnba/houston_comets.webp"
+   },
+   "fetched_at": "2026-12-15T06:55:29.542087+00:00"
   },
   "wnba/indiana_fever": {
    "name": "Indiana Fever",
