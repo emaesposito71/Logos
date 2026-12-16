@@ -1,11 +1,11 @@
 {
  "source": "ESPN (site.api.espn.com + a.espncdn.com)",
- "updated_at": "2026-12-16T03:03:38.631886+00:00",
+ "updated_at": "2026-12-16T14:43:59.791719+00:00",
  "webp": 512,
  "webp_quality": 80,
- "count": 2899,
+ "count": 2900,
  "teams": 3676,
- "missing": 777,
+ "missing": 776,
  "logos": {
   "mlb/arizona_diamondbacks": {
    "name": "Arizona Diamondbacks",
@@ -9015,15 +9015,15 @@
    "league_name": "NCAA football",
    "slug": "bluefield_ramblin_rams",
    "team_id": "495",
-   "logo_url": "https://a.espncdn.com/guid/d6be5503-833b-3256-6003-4463df263f45/logos/default-dark.png",
-   "hash": "https://a.espncdn.com/guid/d6be5503-833b-3256-6003-4463df263f45/logos/default-dark.png",
+   "logo_url": "https://a.espncdn.com/guid/d6be5503-833b-3256-6003-4463df263f45/logos/default.png",
+   "hash": "https://a.espncdn.com/guid/d6be5503-833b-3256-6003-4463df263f45/logos/default.png",
    "webp": 512,
    "webp_quality": 80,
    "webp_file": {
-    "hash": "https://a.espncdn.com/guid/d6be5503-833b-3256-6003-4463df263f45/logos/default-dark.png",
+    "hash": "https://a.espncdn.com/guid/d6be5503-833b-3256-6003-4463df263f45/logos/default.png",
     "file": "ncaa-fb/bluefield_ramblin_rams.webp"
    },
-   "fetched_at": "2026-12-16T03:03:38.631538+00:00"
+   "fetched_at": "2026-12-16T14:43:58.511919+00:00"
   },
   "ncaa-fb/bluefield_state_big_blue": {
    "name": "Bluefield State Big Blue",
@@ -13547,13 +13547,15 @@
    "league_name": "NCAA football",
    "slug": "lyon_scots",
    "team_id": "101161",
-   "logo_url": "",
-   "logo_missing": true,
-   "hash": "missing",
+   "logo_url": "https://a.espncdn.com/guid/806e980e-483a-33a1-a821-11a127447207/logos/default.png",
+   "hash": "https://a.espncdn.com/guid/806e980e-483a-33a1-a821-11a127447207/logos/default.png",
    "webp": 512,
    "webp_quality": 80,
-   "webp_file": null,
-   "fetched_at": "2026-09-20T11:36:28.767200+00:00"
+   "webp_file": {
+    "hash": "https://a.espncdn.com/guid/806e980e-483a-33a1-a821-11a127447207/logos/default.png",
+    "file": "ncaa-fb/lyon_scots.webp"
+   },
+   "fetched_at": "2026-12-16T14:43:59.790755+00:00"
   },
   "ncaa-fb/macalester_scots": {
    "name": "Macalester Scots",
