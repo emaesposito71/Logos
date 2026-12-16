@@ -1,6 +1,6 @@
 {
  "source": "ESPN (site.api.espn.com + a.espncdn.com)",
- "updated_at": "2026-12-16T14:43:59.791719+00:00",
+ "updated_at": "2026-12-16T22:43:51.667995+00:00",
  "webp": 512,
  "webp_quality": 80,
  "count": 2900,
@@ -11033,15 +11033,15 @@
    "league_name": "NCAA football",
    "slug": "elgin_eagles",
    "team_id": "122775",
-   "logo_url": "https://a.espncdn.com/guid/56ab1736-f69c-3334-8fd7-95f4f76976f7/logos/default-dark.png",
-   "hash": "https://a.espncdn.com/guid/56ab1736-f69c-3334-8fd7-95f4f76976f7/logos/default-dark.png",
+   "logo_url": "https://a.espncdn.com/guid/56ab1736-f69c-3334-8fd7-95f4f76976f7/logos/default.png",
+   "hash": "https://a.espncdn.com/guid/56ab1736-f69c-3334-8fd7-95f4f76976f7/logos/default.png",
    "webp": 512,
    "webp_quality": 80,
    "webp_file": {
-    "hash": "https://a.espncdn.com/guid/56ab1736-f69c-3334-8fd7-95f4f76976f7/logos/default-dark.png",
+    "hash": "https://a.espncdn.com/guid/56ab1736-f69c-3334-8fd7-95f4f76976f7/logos/default.png",
     "file": "ncaa-fb/elgin_eagles.webp"
    },
-   "fetched_at": "2026-12-16T03:03:38.629348+00:00"
+   "fetched_at": "2026-12-16T22:43:51.667556+00:00"
   },
   "ncaa-fb/elizabeth_city_state_vikings": {
    "name": "Elizabeth City State Vikings",
