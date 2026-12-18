@@ -1,11 +1,11 @@
 {
  "source": "ESPN (site.api.espn.com + a.espncdn.com)",
- "updated_at": "2026-12-18T19:09:43.475523+00:00",
+ "updated_at": "2026-12-18T22:58:39.861227+00:00",
  "webp": 512,
  "webp_quality": 80,
- "count": 2901,
+ "count": 2900,
  "teams": 3676,
- "missing": 775,
+ "missing": 776,
  "logos": {
   "mlb/arizona_diamondbacks": {
    "name": "Arizona Diamondbacks",
@@ -16793,15 +16793,13 @@
    "league_name": "NCAA football",
    "slug": "simpson_ca_red_hawks",
    "team_id": "129758",
-   "logo_url": "https://a.espncdn.com/guid/9a1fec91-e27e-3fd7-8ed9-14316629feee/logos/primary_logo_on_secondary_color.png",
-   "hash": "https://a.espncdn.com/guid/9a1fec91-e27e-3fd7-8ed9-14316629feee/logos/primary_logo_on_secondary_color.png",
+   "logo_url": "",
+   "logo_missing": true,
+   "hash": "missing",
    "webp": 512,
    "webp_quality": 80,
-   "webp_file": {
-    "hash": "https://a.espncdn.com/guid/9a1fec91-e27e-3fd7-8ed9-14316629feee/logos/primary_logo_on_secondary_color.png",
-    "file": "ncaa-fb/simpson_ca_red_hawks.webp"
-   },
-   "fetched_at": "2026-12-18T19:09:43.474842+00:00"
+   "webp_file": null,
+   "fetched_at": "2026-12-18T22:58:39.826041+00:00"
   },
   "ncaa-fb/simpson_ia_storm": {
    "name": "Simpson (IA) Storm",
