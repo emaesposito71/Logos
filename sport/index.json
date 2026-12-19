@@ -1,6 +1,6 @@
 {
  "source": "ESPN (site.api.espn.com + a.espncdn.com)",
- "updated_at": "2026-12-19T02:27:22.129550+00:00",
+ "updated_at": "2026-12-19T08:21:20.299280+00:00",
  "webp": 512,
  "webp_quality": 80,
  "count": 2902,
@@ -10433,15 +10433,15 @@
    "league_name": "NCAA football",
    "slug": "cumberlands_indians",
    "team_id": "511",
-   "logo_url": "https://a.espncdn.com/guid/3dff9ade-9ade-896d-fa2c-2cebfd6ae828/logos/default-dark.png",
-   "hash": "https://a.espncdn.com/guid/3dff9ade-9ade-896d-fa2c-2cebfd6ae828/logos/default-dark.png",
+   "logo_url": "https://a.espncdn.com/guid/3dff9ade-9ade-896d-fa2c-2cebfd6ae828/logos/default.png",
+   "hash": "https://a.espncdn.com/guid/3dff9ade-9ade-896d-fa2c-2cebfd6ae828/logos/default.png",
    "webp": 512,
    "webp_quality": 80,
    "webp_file": {
-    "hash": "https://a.espncdn.com/guid/3dff9ade-9ade-896d-fa2c-2cebfd6ae828/logos/default-dark.png",
+    "hash": "https://a.espncdn.com/guid/3dff9ade-9ade-896d-fa2c-2cebfd6ae828/logos/default.png",
     "file": "ncaa-fb/cumberlands_indians.webp"
    },
-   "fetched_at": "2026-12-19T02:27:22.129270+00:00"
+   "fetched_at": "2026-12-19T08:21:19.974393+00:00"
   },
   "ncaa-fb/curry_colonels": {
    "name": "Curry Colonels",
@@ -16795,15 +16795,15 @@
    "league_name": "NCAA football",
    "slug": "simpson_ca_red_hawks",
    "team_id": "129758",
-   "logo_url": "https://a.espncdn.com/guid/9a1fec91-e27e-3fd7-8ed9-14316629feee/logos/default.png",
-   "hash": "https://a.espncdn.com/guid/9a1fec91-e27e-3fd7-8ed9-14316629feee/logos/default.png",
+   "logo_url": "https://a.espncdn.com/guid/9a1fec91-e27e-3fd7-8ed9-14316629feee/logos/primary_logo_on_black_color.png",
+   "hash": "https://a.espncdn.com/guid/9a1fec91-e27e-3fd7-8ed9-14316629feee/logos/primary_logo_on_black_color.png",
    "webp": 512,
    "webp_quality": 80,
    "webp_file": {
-    "hash": "https://a.espncdn.com/guid/9a1fec91-e27e-3fd7-8ed9-14316629feee/logos/default.png",
+    "hash": "https://a.espncdn.com/guid/9a1fec91-e27e-3fd7-8ed9-14316629feee/logos/primary_logo_on_black_color.png",
     "file": "ncaa-fb/simpson_ca_red_hawks.webp"
    },
-   "fetched_at": "2026-12-19T02:27:22.127400+00:00"
+   "fetched_at": "2026-12-19T08:21:20.298322+00:00"
   },
   "ncaa-fb/simpson_ia_storm": {
    "name": "Simpson (IA) Storm",
