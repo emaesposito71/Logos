@@ -1,6 +1,6 @@
 {
  "source": "ESPN (site.api.espn.com + a.espncdn.com)",
- "updated_at": "2026-12-19T14:27:49.627751+00:00",
+ "updated_at": "2026-12-19T18:41:07.424493+00:00",
  "webp": 512,
  "webp_quality": 80,
  "count": 2902,
@@ -10433,15 +10433,15 @@
    "league_name": "NCAA football",
    "slug": "cumberlands_indians",
    "team_id": "511",
-   "logo_url": "https://a.espncdn.com/guid/3dff9ade-9ade-896d-fa2c-2cebfd6ae828/logos/default-dark.png",
-   "hash": "https://a.espncdn.com/guid/3dff9ade-9ade-896d-fa2c-2cebfd6ae828/logos/default-dark.png",
+   "logo_url": "https://a.espncdn.com/guid/3dff9ade-9ade-896d-fa2c-2cebfd6ae828/logos/default.png",
+   "hash": "https://a.espncdn.com/guid/3dff9ade-9ade-896d-fa2c-2cebfd6ae828/logos/default.png",
    "webp": 512,
    "webp_quality": 80,
    "webp_file": {
-    "hash": "https://a.espncdn.com/guid/3dff9ade-9ade-896d-fa2c-2cebfd6ae828/logos/default-dark.png",
+    "hash": "https://a.espncdn.com/guid/3dff9ade-9ade-896d-fa2c-2cebfd6ae828/logos/default.png",
     "file": "ncaa-fb/cumberlands_indians.webp"
    },
-   "fetched_at": "2026-12-19T14:27:49.626985+00:00"
+   "fetched_at": "2026-12-19T18:41:07.423654+00:00"
   },
   "ncaa-fb/curry_colonels": {
    "name": "Curry Colonels",
