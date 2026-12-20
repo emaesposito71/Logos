@@ -1,6 +1,6 @@
 {
  "source": "ESPN (site.api.espn.com + a.espncdn.com)",
- "updated_at": "2026-12-20T13:38:32.835797+00:00",
+ "updated_at": "2026-12-20T18:42:40.309266+00:00",
  "webp": 512,
  "webp_quality": 80,
  "count": 2904,
@@ -8313,15 +8313,15 @@
    "league_name": "NCAA football",
    "slug": "apprentice_school_builders",
    "team_id": "3111",
-   "logo_url": "https://a.espncdn.com/guid/fe40f616-5dde-6dad-09f6-bb44f2c69b0c/logos/primary_logo_on_primary_color.png",
-   "hash": "https://a.espncdn.com/guid/fe40f616-5dde-6dad-09f6-bb44f2c69b0c/logos/primary_logo_on_primary_color.png",
+   "logo_url": "https://a.espncdn.com/guid/fe40f616-5dde-6dad-09f6-bb44f2c69b0c/logos/default.png",
+   "hash": "https://a.espncdn.com/guid/fe40f616-5dde-6dad-09f6-bb44f2c69b0c/logos/default.png",
    "webp": 512,
    "webp_quality": 80,
    "webp_file": {
-    "hash": "https://a.espncdn.com/guid/fe40f616-5dde-6dad-09f6-bb44f2c69b0c/logos/primary_logo_on_primary_color.png",
+    "hash": "https://a.espncdn.com/guid/fe40f616-5dde-6dad-09f6-bb44f2c69b0c/logos/default.png",
     "file": "ncaa-fb/apprentice_school_builders.webp"
    },
-   "fetched_at": "2026-12-20T06:52:17.440599+00:00"
+   "fetched_at": "2026-12-20T18:42:40.308461+00:00"
   },
   "ncaa-fb/arizona_christian_firestorm": {
    "name": "Arizona Christian Firestorm",
