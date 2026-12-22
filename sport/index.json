@@ -1,11 +1,11 @@
 {
  "source": "ESPN (site.api.espn.com + a.espncdn.com)",
- "updated_at": "2026-12-22T09:21:51.132826+00:00",
+ "updated_at": "2026-12-22T17:04:11.456622+00:00",
  "webp": 512,
  "webp_quality": 80,
- "count": 2904,
+ "count": 2905,
  "teams": 3679,
- "missing": 775,
+ "missing": 774,
  "logos": {
   "mlb/arizona_diamondbacks": {
    "name": "Arizona Diamondbacks",
@@ -2243,13 +2243,15 @@
    "league_name": "NCAA baseball",
    "slug": "davenport_panthers",
    "team_id": "129820",
-   "logo_url": "",
-   "logo_missing": true,
-   "hash": "missing",
+   "logo_url": "https://a.espncdn.com/i/teamlogos/ncaa/500/3092.png",
+   "hash": "https://a.espncdn.com/i/teamlogos/ncaa/500/3092.png",
    "webp": 512,
    "webp_quality": 80,
-   "webp_file": null,
-   "fetched_at": "2026-12-22T09:21:51.062736+00:00"
+   "webp_file": {
+    "hash": "https://a.espncdn.com/i/teamlogos/ncaa/500/3092.png",
+    "file": "ncaa-base/davenport_panthers.webp"
+   },
+   "fetched_at": "2026-12-22T17:04:11.455751+00:00"
   },
   "ncaa-base/davidson_wildcats": {
    "name": "Davidson Wildcats",
