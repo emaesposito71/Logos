@@ -1,11 +1,11 @@
 {
  "source": "ESPN (site.api.espn.com + a.espncdn.com)",
- "updated_at": "2026-12-22T01:43:49.431362+00:00",
+ "updated_at": "2026-12-22T09:21:51.132826+00:00",
  "webp": 512,
  "webp_quality": 80,
  "count": 2904,
- "teams": 3676,
- "missing": 772,
+ "teams": 3679,
+ "missing": 775,
  "logos": {
   "mlb/arizona_diamondbacks": {
    "name": "Arizona Diamondbacks",
@@ -2237,6 +2237,20 @@
    },
    "fetched_at": "2026-09-20T11:35:48.777533+00:00"
   },
+  "ncaa-base/davenport_panthers": {
+   "name": "Davenport Panthers",
+   "league": "ncaa-base",
+   "league_name": "NCAA baseball",
+   "slug": "davenport_panthers",
+   "team_id": "129820",
+   "logo_url": "",
+   "logo_missing": true,
+   "hash": "missing",
+   "webp": 512,
+   "webp_quality": 80,
+   "webp_file": null,
+   "fetched_at": "2026-12-22T09:21:51.062736+00:00"
+  },
   "ncaa-base/davidson_wildcats": {
    "name": "Davidson Wildcats",
    "league": "ncaa-base",
@@ -2934,6 +2948,20 @@
     "file": "ncaa-base/gonzaga_bulldogs.webp"
    },
    "fetched_at": "2026-09-20T11:35:54.566117+00:00"
+  },
+  "ncaa-base/grace_christian_tigers": {
+   "name": "Grace Christian Tigers",
+   "league": "ncaa-base",
+   "league_name": "NCAA baseball",
+   "slug": "grace_christian_tigers",
+   "team_id": "129821",
+   "logo_url": "",
+   "logo_missing": true,
+   "hash": "missing",
+   "webp": 512,
+   "webp_quality": 80,
+   "webp_file": null,
+   "fetched_at": "2026-12-22T09:21:51.063436+00:00"
   },
   "ncaa-base/grambling_tigers": {
    "name": "Grambling Tigers",
@@ -4188,6 +4216,20 @@
     "file": "ncaa-base/miami_oh_redhawks.webp"
    },
    "fetched_at": "2026-09-20T11:36:03.987493+00:00"
+  },
+  "ncaa-base/michigan_dearborn_wolverines": {
+   "name": "Michigan Dearborn Wolverines",
+   "league": "ncaa-base",
+   "league_name": "NCAA baseball",
+   "slug": "michigan_dearborn_wolverines",
+   "team_id": "129819",
+   "logo_url": "",
+   "logo_missing": true,
+   "hash": "missing",
+   "webp": 512,
+   "webp_quality": 80,
+   "webp_file": null,
+   "fetched_at": "2026-12-22T09:21:51.064725+00:00"
   },
   "ncaa-base/michigan_state_spartans": {
    "name": "Michigan State Spartans",
