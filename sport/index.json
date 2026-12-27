@@ -1,11 +1,11 @@
 {
  "source": "ESPN (site.api.espn.com + a.espncdn.com)",
- "updated_at": "2026-12-26T23:53:09.691395+00:00",
+ "updated_at": "2026-12-27T06:17:21.599699+00:00",
  "webp": 512,
  "webp_quality": 80,
  "count": 2905,
- "teams": 3679,
- "missing": 774,
+ "teams": 3681,
+ "missing": 776,
  "logos": {
   "mlb/arizona_diamondbacks": {
    "name": "Arizona Diamondbacks",
@@ -2110,6 +2110,20 @@
     "file": "ncaa-base/columbia_lions.webp"
    },
    "fetched_at": "2026-09-20T11:35:47.947810+00:00"
+  },
+  "ncaa-base/concordia_chicago_cougars": {
+   "name": "Concordia Chicago Cougars",
+   "league": "ncaa-base",
+   "league_name": "NCAA baseball",
+   "slug": "concordia_chicago_cougars",
+   "team_id": "129824",
+   "logo_url": "",
+   "logo_missing": true,
+   "hash": "missing",
+   "webp": 512,
+   "webp_quality": 80,
+   "webp_file": null,
+   "fetched_at": "2026-12-27T06:17:21.533662+00:00"
   },
   "ncaa-base/concordia_st._paul_golden_bears": {
    "name": "Concordia St. Paul Golden Bears",
@@ -5288,6 +5302,20 @@
     "file": "ncaa-base/pacific_tigers.webp"
    },
    "fetched_at": "2026-09-20T11:36:10.689853+00:00"
+  },
+  "ncaa-base/park_university_gilbert_buccaneers": {
+   "name": "Park University Gilbert Buccaneers",
+   "league": "ncaa-base",
+   "league_name": "NCAA baseball",
+   "slug": "park_university_gilbert_buccaneers",
+   "team_id": "129823",
+   "logo_url": "",
+   "logo_missing": true,
+   "hash": "missing",
+   "webp": 512,
+   "webp_quality": 80,
+   "webp_file": null,
+   "fetched_at": "2026-12-27T06:17:21.543591+00:00"
   },
   "ncaa-base/pearl_river_pearl": {
    "name": "Pearl River PEARL",
