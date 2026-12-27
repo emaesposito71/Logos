@@ -1,11 +1,11 @@
 {
  "source": "ESPN (site.api.espn.com + a.espncdn.com)",
- "updated_at": "2026-12-27T06:17:21.599699+00:00",
+ "updated_at": "2026-12-27T13:49:11.161763+00:00",
  "webp": 512,
  "webp_quality": 80,
- "count": 2905,
+ "count": 2906,
  "teams": 3681,
- "missing": 776,
+ "missing": 775,
  "logos": {
   "mlb/arizona_diamondbacks": {
    "name": "Arizona Diamondbacks",
@@ -4239,13 +4239,15 @@
    "league_name": "NCAA baseball",
    "slug": "michigan_dearborn_wolverines",
    "team_id": "129819",
-   "logo_url": "",
-   "logo_missing": true,
-   "hash": "missing",
+   "logo_url": "https://a.espncdn.com/guid/53a60c4f-6572-32eb-9218-77cdb1222c19/logos/default-dark.png",
+   "hash": "https://a.espncdn.com/guid/53a60c4f-6572-32eb-9218-77cdb1222c19/logos/default-dark.png",
    "webp": 512,
    "webp_quality": 80,
-   "webp_file": null,
-   "fetched_at": "2026-12-22T09:21:51.064725+00:00"
+   "webp_file": {
+    "hash": "https://a.espncdn.com/guid/53a60c4f-6572-32eb-9218-77cdb1222c19/logos/default-dark.png",
+    "file": "ncaa-base/michigan_dearborn_wolverines.webp"
+   },
+   "fetched_at": "2026-12-27T13:49:11.161300+00:00"
   },
   "ncaa-base/michigan_state_spartans": {
    "name": "Michigan State Spartans",
