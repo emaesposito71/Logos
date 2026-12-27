@@ -1,11 +1,11 @@
 {
  "source": "ESPN (site.api.espn.com + a.espncdn.com)",
- "updated_at": "2026-12-27T19:00:40.869058+00:00",
+ "updated_at": "2026-12-27T23:06:49.653129+00:00",
  "webp": 512,
  "webp_quality": 80,
  "count": 2906,
- "teams": 3681,
- "missing": 775,
+ "teams": 3682,
+ "missing": 776,
  "logos": {
   "mlb/arizona_diamondbacks": {
    "name": "Arizona Diamondbacks",
@@ -3678,6 +3678,20 @@
     "file": "ncaa-base/lenoir_rhyne_bears.webp"
    },
    "fetched_at": "2026-09-20T11:36:00.014574+00:00"
+  },
+  "ncaa-base/lewis_flyers": {
+   "name": "Lewis Flyers",
+   "league": "ncaa-base",
+   "league_name": "NCAA baseball",
+   "slug": "lewis_flyers",
+   "team_id": "129828",
+   "logo_url": "",
+   "logo_missing": true,
+   "hash": "missing",
+   "webp": 512,
+   "webp_quality": 80,
+   "webp_file": null,
+   "fetched_at": "2026-12-27T23:06:49.588232+00:00"
   },
   "ncaa-base/liberty_flames": {
    "name": "Liberty Flames",
