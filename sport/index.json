@@ -1,11 +1,11 @@
 {
  "source": "ESPN (site.api.espn.com + a.espncdn.com)",
- "updated_at": "2026-12-28T03:05:07.612073+00:00",
+ "updated_at": "2026-12-28T12:06:33.709987+00:00",
  "webp": 512,
  "webp_quality": 80,
- "count": 2906,
+ "count": 2907,
  "teams": 3682,
- "missing": 776,
+ "missing": 775,
  "logos": {
   "mlb/arizona_diamondbacks": {
    "name": "Arizona Diamondbacks",
@@ -2117,13 +2117,15 @@
    "league_name": "NCAA baseball",
    "slug": "concordia_chicago_cougars",
    "team_id": "129824",
-   "logo_url": "",
-   "logo_missing": true,
-   "hash": "missing",
+   "logo_url": "https://a.espncdn.com/i/teamlogos/ncaa/500/2151.png",
+   "hash": "https://a.espncdn.com/i/teamlogos/ncaa/500/2151.png",
    "webp": 512,
    "webp_quality": 80,
-   "webp_file": null,
-   "fetched_at": "2026-12-27T06:17:21.533662+00:00"
+   "webp_file": {
+    "hash": "https://a.espncdn.com/i/teamlogos/ncaa/500/2151.png",
+    "file": "ncaa-base/concordia_chicago_cougars.webp"
+   },
+   "fetched_at": "2026-12-28T12:06:33.709432+00:00"
   },
   "ncaa-base/concordia_st._paul_golden_bears": {
    "name": "Concordia St. Paul Golden Bears",
