@@ -1,10 +1,10 @@
 {
  "source": "ESPN (site.api.espn.com + a.espncdn.com)",
- "updated_at": "2027-01-01T03:00:53.780523+00:00",
+ "updated_at": "2027-01-01T11:38:32.760132+00:00",
  "webp": 512,
  "webp_quality": 80,
- "count": 2907,
- "teams": 3682,
+ "count": 2908,
+ "teams": 3683,
  "missing": 775,
  "logos": {
   "mlb/arizona_diamondbacks": {
@@ -16566,6 +16566,22 @@
     "file": "ncaa-fb/saint_francis_red_flash.webp"
    },
    "fetched_at": "2026-09-20T10:58:58.049689+00:00"
+  },
+  "ncaa-fb/saint_francis_red_wolves": {
+   "name": "Saint Francis Red Wolves",
+   "league": "ncaa-fb",
+   "league_name": "NCAA football",
+   "slug": "saint_francis_red_wolves",
+   "team_id": "2598",
+   "logo_url": "https://a.espncdn.com/i/teamlogos/ncaa/500/2598.png",
+   "hash": "https://a.espncdn.com/i/teamlogos/ncaa/500/2598.png",
+   "webp": 512,
+   "webp_quality": 80,
+   "webp_file": {
+    "hash": "https://a.espncdn.com/i/teamlogos/ncaa/500/2598.png",
+    "file": "ncaa-fb/saint_francis_red_wolves.webp"
+   },
+   "fetched_at": "2027-01-01T11:38:32.759419+00:00"
   },
   "ncaa-fb/saint_john_s_mn_johnnies": {
    "name": "Saint John's (MN) Johnnies",
